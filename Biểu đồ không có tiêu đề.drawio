@@ -1,0 +1,170 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3" pages="2">
+  <diagram name="Trang-1" id="yzsl9rjH5USmxwwRDFzG">
+    <mxGraphModel dx="4031" dy="1308" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-1" value="chu trình xử lý thông tin của máy tính" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1170" y="70" width="370" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-3" value="&lt;p data-end=&quot;260&quot; data-start=&quot;205&quot;&gt;Người dùng cung cấp thông tin đầu vào cho máy ATM, gồm:&lt;/p&gt;&lt;ul data-end=&quot;357&quot; data-start=&quot;262&quot;&gt;&lt;li data-end=&quot;311&quot; data-start=&quot;262&quot;&gt;&lt;p data-end=&quot;311&quot; data-start=&quot;264&quot;&gt;&lt;strong data-end=&quot;275&quot; data-start=&quot;264&quot;&gt;Thẻ ATM&lt;/strong&gt; và/hoặc &lt;strong data-end=&quot;311&quot; data-start=&quot;284&quot;&gt;xác thực vân tay/mã PIN&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;311&quot; data-start=&quot;262&quot;&gt;&lt;p data-end=&quot;311&quot; data-start=&quot;264&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot; data-end=&quot;334&quot; data-start=&quot;314&quot;&gt;Số tiền muốn rút&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (ví dụ: 2.000.000 VNĐ)&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-718" y="80" width="366" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-4" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-1" target="uYjyvaYtZ-8yPN9UY6i3-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="140" as="sourcePoint" />
+            <mxPoint x="390" y="90" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-8" value="&amp;nbsp;1. &lt;strong data-end=&quot;202&quot; data-start=&quot;183&quot;&gt;Đầu vào (Input)&lt;/strong&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uYjyvaYtZ-8yPN9UY6i3-4">
+          <mxGeometry x="0.0273" y="1" relative="1" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-5" target="uYjyvaYtZ-8yPN9UY6i3-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-5" value="Máy ATM thực hiện các bước xử lý thông tin theo trình tự:" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-680" y="320" width="290" height="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-3" target="uYjyvaYtZ-8yPN9UY6i3-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="450" as="sourcePoint" />
+            <mxPoint x="470" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-10" value="Xử lý (Processing)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uYjyvaYtZ-8yPN9UY6i3-7">
+          <mxGeometry x="-0.3156" y="-1" relative="1" as="geometry">
+            <mxPoint x="31" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-11" target="uYjyvaYtZ-8yPN9UY6i3-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-11" value="&lt;h3 data-end=&quot;494&quot; data-start=&quot;457&quot;&gt; &lt;strong data-end=&quot;494&quot; data-start=&quot;463&quot;&gt;Bước 1: Xác thực người dùng&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;603&quot; data-start=&quot;495&quot;&gt;&lt;li data-end=&quot;527&quot; data-start=&quot;495&quot;&gt;&lt;p data-end=&quot;527&quot; data-start=&quot;497&quot;&gt;Kiểm tra mã PIN có đúng không.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;603&quot; data-start=&quot;528&quot;&gt;&lt;p data-end=&quot;603&quot; data-start=&quot;530&quot;&gt;Kiểm tra thẻ có bị khóa, hết hạn hoặc nằm trong danh sách cảnh báo không.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;662&quot; data-start=&quot;605&quot;&gt;&amp;nbsp;Nếu &lt;strong data-end=&quot;628&quot; data-start=&quot;612&quot;&gt;không hợp lệ&lt;/strong&gt;, máy dừng xử lý và thông báo lỗi.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-330" y="317.5" width="545" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-12" target="uYjyvaYtZ-8yPN9UY6i3-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-12" value="&lt;h3 data-end=&quot;711&quot; data-start=&quot;669&quot;&gt;&lt;strong data-end=&quot;711&quot; data-start=&quot;675&quot;&gt;Bước 2: Kiểm tra số dư tài khoản&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;865&quot; data-start=&quot;712&quot;&gt;&lt;li data-end=&quot;795&quot; data-start=&quot;712&quot;&gt;&lt;p data-end=&quot;795&quot; data-start=&quot;714&quot;&gt;Máy truy cập hệ thống ngân hàng để kiểm tra số dư của tài khoản liên kết với thẻ.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;865&quot; data-start=&quot;796&quot;&gt;&lt;p data-end=&quot;865&quot; data-start=&quot;798&quot;&gt;So sánh số dư với &lt;strong data-end=&quot;864&quot; data-start=&quot;816&quot;&gt;số tiền yêu cầu rút + phí giao dịch (nếu có)&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;865&quot; data-start=&quot;796&quot;&gt;&lt;p data-end=&quot;865&quot; data-start=&quot;798&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;Nếu &lt;/span&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot; data-end=&quot;892&quot; data-start=&quot;874&quot;&gt;số dư không đủ&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;, từ chối giao dịch.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="298.75" width="285" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-13" value="&lt;h3 data-end=&quot;1479&quot; data-start=&quot;1437&quot;&gt;&lt;strong data-end=&quot;1479&quot; data-start=&quot;1443&quot;&gt;Bước 5: Giao dịch được chấp nhận&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1660&quot; data-start=&quot;1480&quot;&gt;&lt;li data-end=&quot;1537&quot; data-start=&quot;1480&quot;&gt;&lt;p data-end=&quot;1537&quot; data-start=&quot;1482&quot;&gt;Trừ số tiền rút (và phí) khỏi tài khoản của người dùng.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1582&quot; data-start=&quot;1538&quot;&gt;&lt;p data-end=&quot;1582&quot; data-start=&quot;1540&quot;&gt;Ghi nhận giao dịch vào hệ thống ngân hàng.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1614&quot; data-start=&quot;1583&quot;&gt;&lt;p data-end=&quot;1614&quot; data-start=&quot;1585&quot;&gt;In hoặc lưu biên lai điện tử.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1660&quot; data-start=&quot;1615&quot;&gt;&lt;p data-end=&quot;1660&quot; data-start=&quot;1617&quot;&gt;Kích hoạt cơ chế đẩy tiền ra khe nhận tiền.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-930" y="577.5" width="470" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-14" target="uYjyvaYtZ-8yPN9UY6i3-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-14" value="&lt;h3 data-end=&quot;962&quot; data-start=&quot;919&quot;&gt;&lt;strong data-end=&quot;962&quot; data-start=&quot;925&quot;&gt;Bước 3: Kiểm tra hạn mức rút tiền&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1102&quot; data-start=&quot;963&quot;&gt;&lt;li data-end=&quot;1102&quot; data-start=&quot;963&quot;&gt;&lt;p data-end=&quot;1006&quot; data-start=&quot;965&quot;&gt;Kiểm tra xem số tiền yêu cầu có vượt quá:&lt;/p&gt;&lt;ul data-end=&quot;1102&quot; data-start=&quot;1009&quot;&gt;&lt;li data-end=&quot;1037&quot; data-start=&quot;1009&quot;&gt;&lt;p data-end=&quot;1037&quot; data-start=&quot;1011&quot;&gt;Hạn mức rút tiền theo ngày&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1071&quot; data-start=&quot;1040&quot;&gt;&lt;p data-end=&quot;1071&quot; data-start=&quot;1042&quot;&gt;Hạn mức rút cho mỗi giao dịch&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1102&quot; data-start=&quot;1074&quot;&gt;&lt;p data-end=&quot;1102&quot; data-start=&quot;1076&quot;&gt;Hạn mức còn lại trong ngày&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;1163&quot; data-start=&quot;1104&quot;&gt;&amp;nbsp;Nếu vượt hạn mức, từ chối hoặc yêu cầu nhập lại số tiền.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="257.5" y="550" width="430" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-16" target="uYjyvaYtZ-8yPN9UY6i3-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-16" value="&lt;h3 data-end=&quot;1222&quot; data-start=&quot;1170&quot;&gt;&lt;strong data-end=&quot;1222&quot; data-start=&quot;1176&quot;&gt;Bước 4: Kiểm tra khả năng cấp tiền của ATM&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1344&quot; data-start=&quot;1223&quot;&gt;&lt;li data-end=&quot;1270&quot; data-start=&quot;1223&quot;&gt;&lt;p data-end=&quot;1270&quot; data-start=&quot;1225&quot;&gt;Kiểm tra trong máy ATM còn đủ tiền mặt không.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1344&quot; data-start=&quot;1271&quot;&gt;&lt;p data-end=&quot;1344&quot; data-start=&quot;1273&quot;&gt;Kiểm tra máy có sẵn các mệnh giá phù hợp để cấp đúng số tiền hay không.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;1430&quot; data-start=&quot;1346&quot;&gt;&amp;nbsp;Nếu không đủ tiền hoặc không đủ mệnh giá: báo lỗi hoặc đề nghị nhập số tiền khác.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-374" y="570" width="554" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-23" value="&lt;p data-end=&quot;1728&quot; data-start=&quot;1698&quot;&gt;Kết quả trả về cho người dùng:&lt;/p&gt;&lt;ul data-end=&quot;1898&quot; data-start=&quot;1730&quot;&gt;&lt;li data-end=&quot;1772&quot; data-start=&quot;1730&quot;&gt;&lt;p data-end=&quot;1772&quot; data-start=&quot;1732&quot;&gt;&lt;strong data-end=&quot;1744&quot; data-start=&quot;1732&quot;&gt;Tiền mặt&lt;/strong&gt; được cấp qua khe nhận tiền.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1827&quot; data-start=&quot;1773&quot;&gt;&lt;p data-end=&quot;1827&quot; data-start=&quot;1775&quot;&gt;&lt;strong data-end=&quot;1792&quot; data-start=&quot;1775&quot;&gt;Biên lai giấy&lt;/strong&gt; hoặc thông báo điện tử (nếu chọn).&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1898&quot; data-start=&quot;1828&quot;&gt;&lt;p data-end=&quot;1898&quot; data-start=&quot;1830&quot;&gt;&lt;strong data-end=&quot;1857&quot; data-start=&quot;1830&quot;&gt;Thông báo trên màn hình&lt;/strong&gt;: “Giao dịch thành công” hoặc lỗi nếu có.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="-915" y="920" width="440" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-26" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;endWidth=41.66666666666667;endSize=14.166666666666668;" edge="1" parent="1" source="uYjyvaYtZ-8yPN9UY6i3-13" target="uYjyvaYtZ-8yPN9UY6i3-23">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="960" as="sourcePoint" />
+            <mxPoint x="-220" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uYjyvaYtZ-8yPN9UY6i3-27" value="Đầu ra (Output)t" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="uYjyvaYtZ-8yPN9UY6i3-26">
+          <mxGeometry x="-0.1683" y="-8" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Bản sao của Trang-1" id="B6YHUqMq9ZTtUsbKkwCx">
+    <mxGraphModel dx="3080" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-0" />
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-1" parent="26BSqWjoFVBI88IKhQ8N-0" />
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-2" value="chu trình xử lý thông tin của máy tính" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-1170" y="70" width="370" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-3" value="&lt;p data-end=&quot;260&quot; data-start=&quot;205&quot;&gt;Người dùng cung cấp thông tin đầu vào cho máy ATM, gồm:&lt;/p&gt;&lt;ul data-end=&quot;357&quot; data-start=&quot;262&quot;&gt;&lt;li data-end=&quot;311&quot; data-start=&quot;262&quot;&gt;&lt;p data-end=&quot;311&quot; data-start=&quot;264&quot;&gt;&lt;strong data-end=&quot;275&quot; data-start=&quot;264&quot;&gt;Thẻ ATM&lt;/strong&gt; và/hoặc &lt;strong data-end=&quot;311&quot; data-start=&quot;284&quot;&gt;xác thực vân tay/mã PIN&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;311&quot; data-start=&quot;262&quot;&gt;&lt;p data-end=&quot;311&quot; data-start=&quot;264&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot; data-end=&quot;334&quot; data-start=&quot;314&quot;&gt;Số tiền muốn rút&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (ví dụ: 2.000.000 VNĐ)&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-718" y="80" width="366" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-4" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-2" target="26BSqWjoFVBI88IKhQ8N-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="140" as="sourcePoint" />
+            <mxPoint x="390" y="90" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-5" value="&amp;nbsp;1. &lt;strong data-end=&quot;202&quot; data-start=&quot;183&quot;&gt;Đầu vào (Input)&lt;/strong&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="26BSqWjoFVBI88IKhQ8N-4">
+          <mxGeometry x="0.0273" y="1" relative="1" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-7" target="26BSqWjoFVBI88IKhQ8N-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-7" value="Máy ATM thực hiện các bước xử lý thông tin theo trình tự:" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-680" y="320" width="290" height="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-8" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-3" target="26BSqWjoFVBI88IKhQ8N-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="450" as="sourcePoint" />
+            <mxPoint x="470" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-9" value="Xử lý (Processing)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="26BSqWjoFVBI88IKhQ8N-8">
+          <mxGeometry x="-0.3156" y="-1" relative="1" as="geometry">
+            <mxPoint x="31" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-11" target="26BSqWjoFVBI88IKhQ8N-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-11" value="&lt;h3 data-end=&quot;494&quot; data-start=&quot;457&quot;&gt; &lt;strong data-end=&quot;494&quot; data-start=&quot;463&quot;&gt;Bước 1: Xác thực người dùng&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;603&quot; data-start=&quot;495&quot;&gt;&lt;li data-end=&quot;527&quot; data-start=&quot;495&quot;&gt;&lt;p data-end=&quot;527&quot; data-start=&quot;497&quot;&gt;Kiểm tra mã PIN có đúng không.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;603&quot; data-start=&quot;528&quot;&gt;&lt;p data-end=&quot;603&quot; data-start=&quot;530&quot;&gt;Kiểm tra thẻ có bị khóa, hết hạn hoặc nằm trong danh sách cảnh báo không.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;662&quot; data-start=&quot;605&quot;&gt;&amp;nbsp;Nếu &lt;strong data-end=&quot;628&quot; data-start=&quot;612&quot;&gt;không hợp lệ&lt;/strong&gt;, máy dừng xử lý và thông báo lỗi.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-330" y="317.5" width="545" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-13" target="26BSqWjoFVBI88IKhQ8N-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-13" value="&lt;h3 data-end=&quot;711&quot; data-start=&quot;669&quot;&gt;&lt;strong data-end=&quot;711&quot; data-start=&quot;675&quot;&gt;Bước 2: Kiểm tra số dư tài khoản&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;865&quot; data-start=&quot;712&quot;&gt;&lt;li data-end=&quot;795&quot; data-start=&quot;712&quot;&gt;&lt;p data-end=&quot;795&quot; data-start=&quot;714&quot;&gt;Máy truy cập hệ thống ngân hàng để kiểm tra số dư của tài khoản liên kết với thẻ.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;865&quot; data-start=&quot;796&quot;&gt;&lt;p data-end=&quot;865&quot; data-start=&quot;798&quot;&gt;So sánh số dư với &lt;strong data-end=&quot;864&quot; data-start=&quot;816&quot;&gt;số tiền yêu cầu rút + phí giao dịch (nếu có)&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;865&quot; data-start=&quot;796&quot;&gt;&lt;p data-end=&quot;865&quot; data-start=&quot;798&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;Nếu &lt;/span&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot; data-end=&quot;892&quot; data-start=&quot;874&quot;&gt;số dư không đủ&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;, từ chối giao dịch.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="330" y="298.75" width="285" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-14" value="&lt;h3 data-end=&quot;1479&quot; data-start=&quot;1437&quot;&gt;&lt;strong data-end=&quot;1479&quot; data-start=&quot;1443&quot;&gt;Bước 5: Giao dịch được chấp nhận&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1660&quot; data-start=&quot;1480&quot;&gt;&lt;li data-end=&quot;1537&quot; data-start=&quot;1480&quot;&gt;&lt;p data-end=&quot;1537&quot; data-start=&quot;1482&quot;&gt;Trừ số tiền rút (và phí) khỏi tài khoản của người dùng.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1582&quot; data-start=&quot;1538&quot;&gt;&lt;p data-end=&quot;1582&quot; data-start=&quot;1540&quot;&gt;Ghi nhận giao dịch vào hệ thống ngân hàng.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1614&quot; data-start=&quot;1583&quot;&gt;&lt;p data-end=&quot;1614&quot; data-start=&quot;1585&quot;&gt;In hoặc lưu biên lai điện tử.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1660&quot; data-start=&quot;1615&quot;&gt;&lt;p data-end=&quot;1660&quot; data-start=&quot;1617&quot;&gt;Kích hoạt cơ chế đẩy tiền ra khe nhận tiền.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-930" y="577.5" width="470" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-16" target="26BSqWjoFVBI88IKhQ8N-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-16" value="&lt;h3 data-end=&quot;962&quot; data-start=&quot;919&quot;&gt;&lt;strong data-end=&quot;962&quot; data-start=&quot;925&quot;&gt;Bước 3: Kiểm tra hạn mức rút tiền&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1102&quot; data-start=&quot;963&quot;&gt;&lt;li data-end=&quot;1102&quot; data-start=&quot;963&quot;&gt;&lt;p data-end=&quot;1006&quot; data-start=&quot;965&quot;&gt;Kiểm tra xem số tiền yêu cầu có vượt quá:&lt;/p&gt;&lt;ul data-end=&quot;1102&quot; data-start=&quot;1009&quot;&gt;&lt;li data-end=&quot;1037&quot; data-start=&quot;1009&quot;&gt;&lt;p data-end=&quot;1037&quot; data-start=&quot;1011&quot;&gt;Hạn mức rút tiền theo ngày&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1071&quot; data-start=&quot;1040&quot;&gt;&lt;p data-end=&quot;1071&quot; data-start=&quot;1042&quot;&gt;Hạn mức rút cho mỗi giao dịch&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1102&quot; data-start=&quot;1074&quot;&gt;&lt;p data-end=&quot;1102&quot; data-start=&quot;1076&quot;&gt;Hạn mức còn lại trong ngày&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;1163&quot; data-start=&quot;1104&quot;&gt;&amp;nbsp;Nếu vượt hạn mức, từ chối hoặc yêu cầu nhập lại số tiền.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="257.5" y="550" width="430" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-18" target="26BSqWjoFVBI88IKhQ8N-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-18" value="&lt;h3 data-end=&quot;1222&quot; data-start=&quot;1170&quot;&gt;&lt;strong data-end=&quot;1222&quot; data-start=&quot;1176&quot;&gt;Bước 4: Kiểm tra khả năng cấp tiền của ATM&lt;/strong&gt;&lt;/h3&gt;&lt;ul data-end=&quot;1344&quot; data-start=&quot;1223&quot;&gt;&lt;li data-end=&quot;1270&quot; data-start=&quot;1223&quot;&gt;&lt;p data-end=&quot;1270&quot; data-start=&quot;1225&quot;&gt;Kiểm tra trong máy ATM còn đủ tiền mặt không.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1344&quot; data-start=&quot;1271&quot;&gt;&lt;p data-end=&quot;1344&quot; data-start=&quot;1273&quot;&gt;Kiểm tra máy có sẵn các mệnh giá phù hợp để cấp đúng số tiền hay không.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p data-end=&quot;1430&quot; data-start=&quot;1346&quot;&gt;&amp;nbsp;Nếu không đủ tiền hoặc không đủ mệnh giá: báo lỗi hoặc đề nghị nhập số tiền khác.&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-374" y="570" width="554" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-19" value="&lt;p data-end=&quot;1728&quot; data-start=&quot;1698&quot;&gt;Kết quả trả về cho người dùng:&lt;/p&gt;&lt;ul data-end=&quot;1898&quot; data-start=&quot;1730&quot;&gt;&lt;li data-end=&quot;1772&quot; data-start=&quot;1730&quot;&gt;&lt;p data-end=&quot;1772&quot; data-start=&quot;1732&quot;&gt;&lt;strong data-end=&quot;1744&quot; data-start=&quot;1732&quot;&gt;Tiền mặt&lt;/strong&gt; được cấp qua khe nhận tiền.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1827&quot; data-start=&quot;1773&quot;&gt;&lt;p data-end=&quot;1827&quot; data-start=&quot;1775&quot;&gt;&lt;strong data-end=&quot;1792&quot; data-start=&quot;1775&quot;&gt;Biên lai giấy&lt;/strong&gt; hoặc thông báo điện tử (nếu chọn).&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1898&quot; data-start=&quot;1828&quot;&gt;&lt;p data-end=&quot;1898&quot; data-start=&quot;1830&quot;&gt;&lt;strong data-end=&quot;1857&quot; data-start=&quot;1830&quot;&gt;Thông báo trên màn hình&lt;/strong&gt;: “Giao dịch thành công” hoặc lỗi nếu có.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="26BSqWjoFVBI88IKhQ8N-1">
+          <mxGeometry x="-915" y="920" width="440" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-20" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;endWidth=41.66666666666667;endSize=14.166666666666668;" edge="1" parent="26BSqWjoFVBI88IKhQ8N-1" source="26BSqWjoFVBI88IKhQ8N-14" target="26BSqWjoFVBI88IKhQ8N-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="960" as="sourcePoint" />
+            <mxPoint x="-220" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26BSqWjoFVBI88IKhQ8N-21" value="Đầu ra (Output)t" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="26BSqWjoFVBI88IKhQ8N-20">
+          <mxGeometry x="-0.1683" y="-8" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
